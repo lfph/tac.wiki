@@ -1,8 +1,8 @@
 - [ ] Set up mailing list named {project-name}@lists.lfph.io (see Create a Mailing List and Add Moderator and/or Owner to Mailing List)
 - [ ] Work with the project maintainers to determine how source control will be handled and what repositories are needed
-- [ ] Set up Github repositories
+- [X] Set up Github repositories
 	- [ ] Should have settings file; here's an example
-	- [ ] Must comply with common repo structure (You have two quarters to comply, but it's easier to do up front)
+	- [ ] Should comply with common repo structure (You have two quarters to comply, but it's easier to do up front)
 		- [ ] Please note the repolinter section is in flux right now
 - [X] Make sure DCO is turned on
 - [ ] Make sure Maintainers sign off on NEVER TURNING OFF DCO
