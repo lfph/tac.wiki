@@ -4,7 +4,7 @@
 	- [ ] Should have settings file; here's an example
 	- [ ] Must comply with common repo structure (You have two quarters to comply, but it's easier to do up front)
 		- [ ] Please note the repolinter section is in flux right now
-- [ ] Make sure DCO is turned on
+- [X] Make sure DCO is turned on
 - [ ] Make sure Maintainers sign off on NEVER TURNING OFF DCO
 - [ ] License Scan
 - [ ] DCO Scan
