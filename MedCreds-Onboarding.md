@@ -1,5 +1,5 @@
-- [ ] Set up mailing list named {project-name}@lists.lfph.io (see Create a Mailing List and Add Moderator and/or Owner to Mailing List)
-- [ ] Work with the project maintainers to determine how source control will be handled and what repositories are needed
+- [X] Set up mailing list named {project-name}@lists.lfph.io (see Create a Mailing List and Add Moderator and/or Owner to Mailing List)
+- [X] Work with the project maintainers to determine how source control will be handled and what repositories are needed
 - [X] Set up Github repositories
 	- [ ] Should have settings file; here's an example
 	- [ ] Should comply with common repo structure (You have two quarters to comply, but it's easier to do up front)
